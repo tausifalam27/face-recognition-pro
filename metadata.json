@@ -1,0 +1,7 @@
+{
+  "name": "Face Attendance Pro",
+  "description": "A comprehensive face recognition based attendance management system with real-time detection, user registration, and attendance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
